@@ -1,6 +1,9 @@
 # Model weights & binaries (too large for GitHub)
 models/*.gguf
 bin/
+magnitude/
+release/ai-local-portable/
+release/*.zip
 *.exe
 *.dll
 *.zip
